@@ -4,6 +4,3 @@
 
 ## My tools
 ![Static Badge](https://img.shields.io/badge/py-python-blue?logo=pythonanywhere)
-
-## My Yandex
-https://ya.cc/5TKbAE
